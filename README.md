@@ -1,96 +1,101 @@
-# Enterprise IT Support in Practice: Core Skills, Cybersecurity and AI
+# Enterprise IT support in practice
 
-**FEMTECH community training**
+*FEMTECH community training · Core support skills, cybersecurity and AI*
 
-The workplace examples follow Palmline Distribution, a fictional Nigerian company. Amaka works at reception in Lagos, Musa supports dispatch in Ibadan and Efe works remotely in accounts.
+A customer is waiting at the reception desk. Amaka has recorded the sale, but the receipt hasn’t come out. She calls IT. What would you ask before telling her to print again?
 
-## What Is Enterprise IT Support?
+Amaka works for Palmline Distribution, a fictional Nigerian company with branches in Lagos and Ibadan. Her call is where this lesson begins.
 
-Enterprise IT support is the service that helps people use an organisation’s technology to carry out their work. A distribution company depends on computers to record sales, printers to issue receipts, email to contact suppliers and applications to manage stock and payroll. A failure in one of these services has a business consequence. A working sales laptop is of limited help to a receptionist if the customer still cannot collect a receipt.
+## Enterprise IT support
 
-The **service desk** is the usual point of contact when an employee needs help. The technician records the request in a **ticket**, investigates within their authority and follows up with the user. When another team needs to act, the technician passes on the facts and the outstanding question. This is called **escalation**.
+**Enterprise IT support** helps people use an organisation’s technology to do their work. At Palmline, reception needs to issue receipts, dispatch needs to release orders, and accounts needs to run payroll. Knowing what the employee is trying to finish helps the technician choose a useful first check.
 
-### How a Print Job Works
+The **service desk** is where employees report problems. The technician opens a **ticket** to record the symptoms, the checks made and the outcome. If a specialist needs to take over, the technician passes on the evidence and the outstanding question. That handover is called **escalation**.
 
-Amaka signs in with her **account** and opens the sales **application** on her laptop. Her **permissions** allow her to issue a receipt. When she selects Print, the application sends the job to the selected printer’s **queue**, where jobs wait to be processed. The branch **network** connects the laptop to the shared printer. Each step gives the technician something specific to check.
+### The missing receipt
 
-> **Workplace example:** “The printer is broken and a customer is waiting for a receipt.” The technician knows what Amaka can see. The cause still needs investigation.
+Amaka’s **account** identifies her to the sales **application**. Her **permissions** allow her to issue a receipt. When she selects Print, the application sends the receipt to a **queue**, where jobs wait for the selected printer. The branch **network** connects her laptop to that printer.
 
-**What could you check without asking Amaka to send another copy?**
+> **Amaka:** “The printer is broken and a customer is waiting.”
+>
+> **Technician:** “I understand. What happened after you selected Print? Has anything else come out of this printer?”
 
-| What the technician does | What the result tells us |
-| --- | --- |
-| Says, “I understand the customer is waiting. What happened after you selected Print?” | Amaka saw no error. Sending the job again could produce a duplicate. |
-| Asks whether anyone else has printed at reception. | Musa’s dispatch sheet just printed. The shared printer can process at least one user’s jobs. |
-| Asks, “May we check which printer the sales app selected?” | The destination shows Accounts. This explains why nothing appeared at reception. |
-| Checks where the original went, then helps Amaka select Front Desk. | Accounts secures the misplaced receipt. Amaka prints once and confirms the customer received it. |
+Amaka saw no error. A dispatch sheet has just printed at reception, so the technician knows the printer can handle another job. With Amaka’s permission, they look at the destination in the sales app. It reads **Accounts**.
 
-### Technical and Social Skills in the Same Ticket
+“The app remembered Accounts,” the technician explains. “Let’s find the original receipt before we send another copy.” A colleague in Accounts secures the misplaced receipt. Amaka selects **Front Desk**, prints once and hands the receipt to the customer.
 
-**What if Front Desk was already selected?** Ask whether another employee can print to it now. If Musa’s sheet comes out, open the queue with Amaka’s permission and look for her receipt. A paused job gives you a specific lead. If the queue is empty, check whether the sales app actually submitted the job. If nobody can print, check the shared printer’s display for an error, such as an empty paper tray. Before retrying, account for the first job so the customer’s details do not print twice.
+**What if Front Desk was already selected?** If colleagues can still print, check Amaka’s queue for a paused job. An empty queue is a reason to check whether the application submitted the job. If nobody can print, look at the shared printer itself. Its display may tell you the paper tray is empty.
 
-Checking the queue is a technical skill. Asking permission before looking at the screen is a social skill. Both affect the outcome. If the technician says, “You selected the wrong printer,” Amaka may feel blamed. “The application remembered Accounts. Let’s select Front Desk together” explains the cause and gives her a check she can repeat.
+**Closing note**
 
-**Example ticket note:** “Receipt missing at Lagos reception. Another user printed successfully. With Amaka’s permission, checked the sales app and found Accounts selected. Accounts secured the original. Amaka selected Front Desk and confirmed delivery to the customer.”
+> Lagos reception could not issue a receipt. Another job printed successfully. With Amaka’s permission, checked the sales app and found Accounts selected. Accounts secured the original. Amaka selected Front Desk and confirmed the customer received the receipt.
 
-## Cybersecurity in Enterprise IT Support
+## Cybersecurity in everyday support
 
-When Accounts secured the misplaced receipt, the support team was already doing cybersecurity work. Cybersecurity protects information and the systems people use to store, process and share it. At Palmline, those responsibilities show up in everyday requests.
+Finding the original receipt mattered because it contained a customer’s details. That is a **confidentiality** issue. Cybersecurity protects information and the systems people rely on. Three questions help a technician recognise what is at stake.
 
-| Security principle | Meaning | Example |
-| --- | --- | --- |
-| Confidentiality | Only authorised people can see the information. | A receipt with a customer’s details prints in another department. |
-| Integrity | Information remains accurate and changes are authorised. | Someone substitutes a different account number on a supplier invoice. |
-| Availability | Users can reach a service when they need it. | Dispatch cannot open the order system while a driver waits to load. |
+- **Confidentiality — Who can see it?** A customer’s receipt belongs with the people authorised to handle that sale.
+- **Integrity — Can we trust it?** If the bank details on a supplier invoice change, accounts needs to verify who authorised the change before paying.
+- **Availability — Can people use it?** If dispatch cannot open the order system, a driver may be ready to leave while the goods remain at the branch.
 
-### Documented Case: Customers Paid for Food That Never Arrived
+### A documented case in Ghana and Nigeria
 
-On 19 December 2025, INTERPOL reported on a fraud network operating across Ghana and Nigeria. The network used websites and mobile apps that imitated familiar fast-food brands. Customers made payments but did not receive their orders. More than 200 victims lost over US$400,000 across the case. The report does not give a separate loss figure for Nigeria or establish that the genuine restaurants’ systems were breached. [INTERPOL’s Operation Sentinel report](https://www.interpol.int/en/News-and-Events/News/2025/574-arrests-and-USD-3-million-recovered-in-coordinated-cybercrime-operation-across-Africa)
+Customers placed food orders through websites and mobile apps that copied familiar fast-food brands. The services collected payment and the orders never arrived. On 19 December 2025, INTERPOL reported that more than 200 victims had lost over US$400,000 across the Ghana–Nigeria case. The figures cover both countries. The report describes impersonation and gives no evidence that the restaurants’ own systems were breached. [Read INTERPOL’s Operation Sentinel report](https://www.interpol.int/en/News-and-Events/News/2025/574-arrests-and-USD-3-million-recovered-in-coordinated-cybercrime-operation-across-Africa)
 
-**Service-desk question:** A colleague says, “I paid for lunch, but the order hasn’t arrived. This link has the restaurant’s logo and asks me to pay again. Can you check it?” How could you check who sent the request without using the link?
+Imagine a colleague at Palmline asks, “The lunch I paid for hasn’t arrived. This link has the restaurant’s logo and asks me to pay again. Is it genuine?”
 
-**Worked response:** “Let’s hold off on the second payment. Do you have a receipt from a previous order with the restaurant’s contact number?” Use an independently verified contact to ask whether the merchant issued the request. Help the employee report the first payment to their provider through its official channel. Record what each party confirms. A copied logo tells you how a page looks, but it cannot establish who receives the payment.
+Pause the second payment. Help the colleague contact the merchant independently, for example through a number on a receipt from a previous successful order. Ask whether the merchant issued the request. The colleague can also report the original transaction through their payment provider’s official channel.
 
-### Workplace Example: A Password Reset Becomes a Security Incident
+### When a password reset needs a security handover
 
-Back at fictional Palmline, Amaka asks for a work email password reset. When the technician asks what happened before the error, she says, “I entered my password on a page linked from an unexpected email.” This detail raises the possibility of **phishing**, a deceptive message designed to persuade someone to disclose information or perform an unsafe action.
+Amaka calls because she cannot open her work email. She asks for a password reset. The technician asks what happened before the error.
 
-| What the technician says to Amaka | What the technician records for security |
-| --- | --- |
-| “Thank you for telling me, Amaka. Please stop using that link. I’ll refer this to security now. Keep your password and sign-in codes private. Let’s agree how I can reach you while email is unavailable.” | “Amaka reports entering her work password on a page linked from an unexpected email. She reports that email access now fails. Advised her to stop using the link. Possible password exposure. Third-party access is unconfirmed.” |
+> **Amaka:** “I entered my password on a page linked from an unexpected email.”
+>
+> **Technician:** “Thank you for telling me. Please stop using that link. Did you also approve a sign-in request? You can tell me what happened without sharing your password or a code.”
 
-**When can you write “Referred to security”?** Add it after you submit the handover through the approved channel. Include the incident reference if one was issued and record the agreed follow-up route. Ask whether Amaka approved any sign-in requests and add her account to the handover. Before changing account access, verify her identity through the approved recovery procedure. Security reviews the account activity and coordinates recovery. Follow up through the agreed channel and ask Amaka to open email through her usual route to confirm access.
+This could be **phishing**, where a deceptive message persuades someone to disclose information or take an unsafe action. Amaka has reported possible password exposure. Whether someone accessed her mailbox is a separate question for security to investigate.
 
-## Artificial Intelligence in Enterprise IT Support
+**Security handover**
 
-The email handover depends on distinguishing what Amaka reported from what security can verify. The same judgement matters when an AI assistant helps write a ticket. Artificial intelligence (AI) refers to systems that use learned patterns to perform tasks such as grouping similar reports or drafting a response. In enterprise support, an assistant can help a technician make sense of several tickets. A well-written answer can still contain a claim the tickets do not support.
+> Amaka reports entering her work password on a page linked from an unexpected email. She now cannot access work email. Advised her to stop using the link. Possible password exposure. Third-party access is unconfirmed.
 
-Amaka reports that the payroll page shows “Service unavailable” in Lagos. Musa sees the same error in Ibadan but can open work email. Efe can sign in to the staff portal from home, but the payroll page will not load. The reports justify checking a shared service. They do not tell us whether salary payments have been affected.
+Submit the handover promptly through the approved channel. Record Amaka’s answer about sign-in requests, the incident reference when issued and a trusted way to reach her while email is unavailable. Verify her identity through the approved recovery procedure before changing account access. After security coordinates recovery, ask Amaka to open email through her usual route and confirm she can work again.
 
-### Prompt Engineering and Context Engineering
+## AI in enterprise IT support
 
-**Prompt engineering** means designing the instruction. “Fix payroll” gives little direction. A possible answer is “Restart the laptop,” which ignores the pattern across locations. Try this instruction instead:
+**Artificial intelligence (AI)** uses learned patterns to perform tasks such as grouping related tickets or drafting a reply. The same care you took with Amaka’s handover applies here. A technician needs to know which claims the evidence supports before sending an AI-assisted message.
 
-> Use the three ticket summaries to describe the reported impact. List one unknown and one read-only check. Draft a short employee update. Include a cause or recovery estimate only if the application owner confirms it.
+### Three reports about payroll
 
-**Context engineering** means selecting the evidence, rules and access the assistant needs for this task. Supply the three sanitised summaries. Add the owner’s verified status update when it becomes available. Specify that a technician approves outgoing messages. Employee names, payslips, bank details and passwords add exposure without helping diagnose availability.
+- **Amaka, Lagos reception:** “Payroll shows ‘Service unavailable’.”
+- **Musa, Ibadan dispatch:** “I see the same error. Work email still opens.”
+- **Efe, working remotely:** “I can sign in to the staff portal, but the payroll page won’t load.”
 
-**Which details belong in the assistant’s context?** Consider Musa’s fictional ticket before and after preparing it for an approved assistant.
+A shared service is worth checking. The reports establish difficulty opening payroll. The cause and any effect on salary payments are still unknown.
 
-| Original ticket | Input for the payroll investigation |
-| --- | --- |
-| “I’m in Ibadan, staff number F-204. Payroll says ‘Service unavailable’. Work email still opens. I’ve attached my payslip.” | “Ibadan branch: payroll shows ‘Service unavailable’. Work email opens.” |
+### Giving the assistant a useful task
 
-The branch helps compare reports, the exact error identifies the symptom, and working email gives the technician another service to compare. Leave out the staff number and attachment. Musa only tested email, so his summary should make no claim about whether he can access the staff portal.
+**Prompt engineering** means writing an instruction that specifies the task, its limits and the output you need. “Fix payroll” leaves the assistant guessing. A technician could give an approved assistant this instruction instead:
 
-**Decision question:** The assistant drafts, “Users in two branches and a remote worker report difficulty opening payroll. A database failure caused the interruption.” Which sentence could you send now? What evidence would you need for the other?
+> Summarise the impact described in the tickets. Identify one unknown and suggest one read-only check. Draft a short employee update. Include a cause or recovery estimate only if the application owner has confirmed it.
 
-**Worked answer:** The first sentence is supported by the tickets. The second needs a verified diagnosis. The application owner then posts, “We confirm an interruption affecting payroll access. Investigation is underway.” That update confirms the interruption while leaving the cause open. The technician can now write, “The payroll application owner has confirmed an access problem and is investigating. We’ll update this ticket when we receive a verified recovery notice.”
+**Context engineering** means choosing the evidence, rules and access available to the assistant. Here, the useful evidence is the three ticket summaries and any verified update from the payroll application owner. One rule is that a technician must approve the outgoing message.
 
-### Agentic AI in Enterprise IT Support
+Suppose Musa’s original ticket includes his staff number and an attached payslip. Prepare it for the assistant as **“Ibadan branch reports ‘Service unavailable’ when opening payroll. Work email opens.”** The location, symptom and comparison service help the investigation. The staff number and payslip can stay out of the AI input.
 
-**Agentic AI** describes a system that can plan steps and use permitted tools. In this case, an agent could read the tickets, propose grouping them, check a read-only status record and draft a message. **Least privilege** means granting only the access needed for those steps. The technician checks the proposed grouping, verifies the source and approves the reply. Reading payroll status does not require permission to edit salaries or send a company-wide message.
+### Checking the draft against the evidence
 
-### Ethical and Safe Use of AI
+> **AI draft:** “Users in two branches and a remote worker report difficulty opening payroll. A database failure caused the interruption.”
 
-Use an approved assistant and give it only the information needed for the task. Apply the same checks to Efe’s remote report as to the branch reports. Set ticket priority according to business impact. The technician who sends an AI-assisted message is responsible for checking its accuracy. When the owner announces recovery, ask an affected user at each location to open their own payslip through the normal route. Record whether access works. Users can confirm success without sharing their payslips.
+**Which sentence could you send?** The tickets support the first. None identifies a database failure. The payroll owner later confirms a service interruption and says the investigation is underway. The technician can now send:
+
+> The payroll application owner has confirmed an access problem and is investigating. We’ll update this ticket when we receive a verified recovery notice.
+
+### Agentic AI and safe use
+
+**Agentic AI** can plan steps and use tools. For the payroll case, an agent could read the ticket summaries, propose grouping them, check the official status record and draft the update. Give it only the access those steps require. This is **least privilege**. The technician verifies the source, approves the grouping and decides what to send. Payroll edits and staff-wide messaging stay outside the agent’s permissions.
+
+Ethical use also affects whose problem gets attention. Apply the same evidence standard to Efe’s remote report as to the branch reports, and set priority according to the impact on people’s work. Use an approved tool, keep credentials and personal payroll details private, and take responsibility for the message you send.
+
+When the owner announces recovery, ask affected staff at both branches and remotely to open payroll through their usual route. They can confirm that their payslips open without sharing a copy. Record who can work again and follow up with anyone still affected.
