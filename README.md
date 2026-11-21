@@ -1,206 +1,200 @@
 # Enterprise IT support in practice
 
-*FEMTECH community training · Core support skills, cybersecurity and AI*
+**FEMTECH Community Training · Ilorin, Kwara State**
 
-A customer is waiting at the reception desk. Amaka has recorded the sale, but the receipt hasn’t come out. She calls IT. What would you ask before telling her to print again?
+An Ilorin employer advertised an IT support role that included helping employees, troubleshooting computers and printers, keeping records and referring difficult faults. The offer was **₦150,000 per month** with HMO, pension, 13th-month pay and leave allowance. The vacancy closed in August 2026. It illustrates one local employer’s expectations. Government House pay and procedures require separate official evidence. [Ilorin vacancy](https://www.profolio.ng/jobs/kennedia-consulting-limited/it-support-officer-ilorin) · [Advert with closing date](https://mail.betajob.ng/public/job/it-support-officer-ilorin-vs6hT1)
 
-Amaka works for Palmline Distribution, a fictional Nigerian company with branches in Lagos and Ibadan. Her call is where this lesson begins.
+The meeting examples below are fictional classroom exercises set at Kwara State Government House. Use invented records and a training laptop. Attendees can complete both demonstrations with a pen and paper.
 
 ## Enterprise IT support
 
-**Enterprise IT support** helps people use an organisation’s technology to do their work. At Palmline, reception needs to issue receipts, dispatch needs to release orders, and accounts needs to run payroll. Knowing what the employee is trying to finish helps the technician choose a useful first check.
+Enterprise IT support helps employees carry out their work using shared devices, accounts, applications and networks. At the start of a call, ask what task the employee was trying to complete, who else is affected and what still works. Record the result so a colleague can continue the investigation.
 
-The **service desk** is where employees report problems. The technician opens a **ticket** to record the symptoms, the checks made and the outcome. If a specialist needs to take over, the technician passes on the evidence and the outstanding question. That handover is called **escalation**.
+### The job behind the ticket
 
-### What an L1 technician owns
+Enterprise IT support helps people use shared technology securely and reliably. An incident interrupts existing work. A service request asks for an agreed service.
 
-**L1**, or first-line support, is the first team to receive and investigate a request. At Palmline, L1 can check a printer queue with the user, consult service status and follow approved account-recovery procedures. The application owner can investigate the payroll service itself. Security can review suspected account compromise. Each organisation defines its own permissions.
+A ticket can begin as a simple written record. Capture the task, scope, checks and outcome. An incident such as a failed shared printer needs investigation. A new printer permission requires authorisation. In both cases the employee needs a named contact who will follow up.
 
-An **incident** interrupts something that normally works. “I printed receipts yesterday and cannot print today” is an incident. A **service request** asks for an agreed service, such as setting up printing for a new member of staff. The distinction changes the next question. For an incident, ask what changed and who is affected. For a new permission, check who can authorise it.
+**Discuss:** When something fails in your office, who gets the call and how does the next person know what was tried?
 
-Some work is **proactive**. If reception repeatedly sends receipts to Accounts, review the pattern with the person responsible for the sales app. An approved change to printer names or default settings might prevent repeat incidents. Record the evidence first so the owner can decide whether a shared setting needs to change.
+### Where responsibility changes
 
-### How to narrow a fault
+L1 interviews, checks and documents. L2 investigates shared services, logs and permissions. L3 investigates recurring failures and designs lasting changes.
 
-Start with the task the user is trying to finish. Record the exact symptom in their words, ask when it last worked and check the scope. Then choose a small check whose result will influence your next decision.
+Team sizes and permissions vary. In a smaller office the same officer may receive the request and contact an external engineer. To prepare for security work, practise a task and preserve a fictional example: record an approved access change, write a phishing handover or verify a device update. The example shows what you can already do and which specialist skills you still need.
 
-| Question | What the answer helps you decide |
+| Level | Skills to practise |
 | --- | --- |
-| Does another person using the same service see the problem? | A shared fault becomes more plausible if several people independently report the same symptom. |
-| Does another service work on the same device? | Working email gives you a comparison when payroll fails. It cannot prove that every network route is healthy. |
-| What changed since the last successful attempt? | A new device, selected printer or account change is a lead to check. Timing alone cannot establish the cause. |
-| What is the impact, and is there a safe workaround? | A queue of waiting customers deserves a different response from a failed test print on a spare laptop. Follow the organisation’s priority rules. |
+| L1 · Service desk | Interview the user, inspect an application or queue, follow approved identity checks, and document recovery. |
+| L2 · Desktop and systems | Read service logs, compare configurations and test authorised changes affecting multiple devices. |
+| L3 · Engineering | Investigate repeat failures, assess business impact, coordinate vendor work and validate a durable change. |
 
-**A useful habit:** Before changing a setting, say what you expect to observe. “If Amaka’s receipt went to Accounts, the sales app should show that destination and Accounts should be able to account for the original.” This gives you a way to test your explanation.
+**Discuss:** Which skill can you practise this week, and what evidence could you bring to an interview?
 
-### The missing receipt
+### How to read a salary figure
 
-Amaka’s **account** identifies her to the sales **application**. Her **permissions** allow her to issue a receipt. When she selects Print, the application sends the receipt to a **queue**, where jobs wait for the selected printer. The branch **network** connects her laptop to that printer.
+UK · £24k–£36k yearly, starter to experienced
 
-> **Amaka:** “The printer is broken and a customer is waiting.”
->
-> **Technician:** “I understand. What happened after you selected Print? Has anything else come out of this printer?”
+Germany · €39.2k gross annual median
 
-Amaka saw no error. A dispatch sheet has just printed at reception, so the technician knows the printer can handle another job. With Amaka’s permission, they look at the destination in the sales app. It reads **Accounts**.
+Canada · C$33.78 hourly median   |   US · US$61,860 annual median
 
-“The app remembered Accounts,” the technician explains. “Let’s find the original receipt before we send another copy.” A colleague in Accounts secures the misplaced receipt. Amaka selects **Front Desk**, prints once and hands the receipt to the customer.
+The Ilorin post involved user support, equipment troubleshooting and record keeping. It required qualifications and NYSC completion specific to that employer. A national median includes experienced staff. Read a vacancy for shifts, experience, required skills, location, gross or net pay and sponsorship terms.
 
-**What if Front Desk was already selected?** If colleagues can still print, check Amaka’s queue for a paused job. An empty queue is a reason to check whether the application submitted the job. If nobody can print, look at the shared printer itself. Its display may tell you the paper tray is empty.
+The UK range is annual. StepStone also gives about €36,000 starting pay in Germany. Canada’s national figure covers 2024–2025 and was updated on 18 November 2026. The US figure is the May 2025 occupational median. [UK National Careers Service](https://nationalcareers.service.gov.uk/job-profiles/it-support-technician) · [StepStone](https://www.stepstone.de/gehalt/IT-Support.html) · [Canada Job Bank](https://www.on.jobbank.gc.ca/wagereport/occupation/3761) · [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm)
 
-**Closing note**
+**Discuss:** Compare the duties, location, experience, hours and benefits before comparing currencies.
 
-> Lagos reception could not issue a receipt. Another job printed successfully. With Amaka’s permission, checked the sales app and found Accounts selected. Accounts secured the original. Amaka selected Front Desk and confirmed the customer received the receipt.
+### “The attendance sheet hasn’t printed.”
 
-### When the first fix does not settle the ticket
+Fictional training exercise set at Kwara State Government House. An officer clicked Print twice. Another officer just printed a test page through the same Reception queue to the same device.
 
-Suppose Amaka selects Front Desk and the receipt still fails. Record that change and its result. Check whether the job is waiting in the correct queue and whether the printer shows an error. If several users are blocked and the issue is beyond your access, tell the employee who will take over and how you will update them.
+An officer can say, ‘I understand the meeting is about to start. May we check where the application sent the sheet?’ The successful test page narrows the fault to investigate. It leaves the application and the selected destination worth checking. Account for earlier jobs before retrying so unnecessary copies of personal details do not circulate.
 
-> **Example escalation:** “Lagos reception cannot issue printed receipts. Front Desk is selected. Jobs from two users are waiting in the same queue. The printer display shows no paper warning. Please check the shared print service. Reception is awaiting an update through the service desk.”
+**Live check.** Open a sample attendance sheet on the training laptop. Have two training destinations available. Inspect the selected destination and any visible job status with the caller’s permission. Secure or otherwise account for earlier jobs, select Reception, then produce one test sheet. With a virtual printer, show the generated file and identify any simulated observations. Record anything you could not verify as unknown.
 
-A ticket should distinguish **reported**, **observed** and **verified** information. “Amaka says the printer is broken” records the report. “The sales app shows Accounts” records an observation. “Amaka printed at reception and gave the customer the receipt” verifies the business outcome. Another technician should be able to continue from your last check without making the employee repeat the whole story.
+**Discuss:** Ask permission. What would you inspect before sending another copy?
 
-**Try the decision.** A branch manager asks you to restart the shared printer while another employee is printing dispatch labels. What would you check first?
+### A ticket someone can continue
 
-<details>
-<summary>Compare your reasoning</summary>
+Write the task, the selected destination, the evidence for each earlier job and the result of the final test.
 
-Find out whether the labels are coming out and whether Amaka’s job reached that printer. A restart could interrupt dispatch and leave the original receipt unaccounted for. If the device genuinely needs a restart, follow the approved procedure and coordinate with the people using it.
+Record the job as printed, queued, cancelled or unknown according to evidence. Two clicks alone do not prove two copies exist. If several users instead fail on the same queue, include the queue name, last successful test, users affected and business impact when referring the ticket. Assign any unresolved privacy follow-up to an owner.
 
-</details>
+> **Example record:** Another user printed through the same Reception queue. Our application showed Protocol selected. Protocol secured one earlier copy. The other job’s outcome is unknown. The officer received the corrected sheet. ICT will check the unresolved job with Protocol.
+
+**Discuss:** Give your note to a partner. Underline one fact you observed and circle one fact you still need.
 
 ## Cybersecurity in everyday support
 
-Finding the original receipt mattered because it contained a customer’s details. That is a **confidentiality** issue. Cybersecurity protects information and the systems people rely on. Three questions help a technician recognise what is at stake.
+Cybersecurity protects information, accounts and services from harmful disclosure, unauthorised changes and disruption. CIA stands for **confidentiality, integrity and availability**. Returning a misplaced attendance sheet protects confidentiality; verifying a proposed guest-list change protects integrity; restoring printing helps availability.
 
-- **Confidentiality — Who can see it?** A customer’s receipt belongs with the people authorised to handle that sale.
-- **Integrity — Can we trust it?** If the bank details on a supplier invoice change, accounts needs to verify who authorised the change before paying.
-- **Availability — Can people use it?** If dispatch cannot open the order system, a driver may be ready to leave while the goods remain at the branch.
+### What are we protecting?
 
-### Identity, access and the limits of a support request
+Confidentiality limits who sees the attendance sheet. Integrity preserves authorised guest-list changes. Availability lets reception complete meeting registration.
 
-**Authentication** checks who someone is. **Authorisation** determines what that person may do. Efe might sign in successfully and still lack permission to view another employee’s payslip. A technician handling an “access denied” message should ask what resource the user needs, check the entitlement through the approved route and involve the resource owner when approval is required.
+A support officer makes security decisions during everyday work. Verify identity before changing access, protect personal details in attachments, and confirm the approved service can be used again. A control can protect more than one aspect of confidentiality, integrity and availability.
 
-**Multi-factor authentication (MFA)** asks for proof from more than one kind of factor, such as a password and possession of a registered device. An unexpected approval prompt matters even when email still opens. Ask whether the employee initiated the sign-in and what response they gave. If they did not initiate it, advise them to deny the unexpected request and report it through the trusted channel. A one-time code stays with the employee.
+**Discuss:** Which of these could be affected when an extra copy prints?
 
-A **threat** is something that could cause harm. A **vulnerability** is a weakness that could allow harm. **Risk** considers how likely the harm is and what it would cost. For example, an impersonator might request an account reset. Accepting a caller’s unverified contact details as identity proof would make that request easier to abuse. Verifying identity through the established recovery process is a **control** that reduces the risk.
+### A familiar logo collected real payments
 
-### A documented case in Ghana and Nigeria
+INTERPOL described food-ordering sites and apps impersonating familiar brands. The network operated in Ghana and Nigeria. Over 200 victims lost more than US$400,000 across the case.
 
-Customers placed food orders through websites and mobile apps that copied familiar fast-food brands. The services collected payment and the orders never arrived. On 19 December 2025, INTERPOL reported that more than 200 victims had lost over US$400,000 across the Ghana–Nigeria case. The figures cover both countries. The report describes impersonation and gives no evidence that the restaurants’ own systems were breached. [Read INTERPOL’s Operation Sentinel report](https://www.interpol.int/en/News-and-Events/News/2025/574-arrests-and-USD-3-million-recovered-in-coordinated-cybercrime-operation-across-Africa)
+Fraudsters imitated food brands and collected payments without fulfilling orders. A support officer can help an employee pause a second payment, reach the genuine merchant independently and report the first transaction through the payment provider’s official channel.
 
-Imagine a colleague at Palmline asks, “The lunch I paid for hasn’t arrived. This link has the restaurant’s logo and asks me to pay again. Is it genuine?”
+[INTERPOL’s Operation Sentinel report, 19 December 2025](https://www.interpol.int/en/News-and-Events/News/2025/574-arrests-and-USD-3-million-recovered-in-coordinated-cybercrime-operation-across-Africa)
 
-Pause the second payment. Help the colleague contact the merchant independently, for example through a number on a receipt from a previous successful order. Ask whether the merchant issued the request. The colleague can also report the original transaction through their payment provider’s official channel.
+**Discuss:** How would you check a second payment request independently?
 
-### When a password reset needs a security handover
+### What did the employee actually observe?
 
-Amaka calls because she cannot open her work email. She asks for a password reset. The technician asks what happened before the error.
+Unexpected approval prompts, an emailed sign-in page or inaccessible files can each trigger a report. The identity of the person responsible needs investigation.
 
-> **Amaka:** “I entered my password on a page linked from an unexpected email.”
+External impersonators, people using compromised credentials and insiders can present different risks. An indicator is something observable. A vulnerability is a weakness that could allow harm. Example handover: ‘Employee reports entering their password on a page linked from unexpected email. Sign-in now fails. Advised them to stop using the link. Possible credential exposure; mailbox access by another person remains unconfirmed.’ Record referrals after submission.
+
+| Concern | Immediate support action |
+| --- | --- |
+| Unexpected sign-in approval request | Ask whether the user initiated it. Advise them to deny unexpected prompts, keep codes private and report through a trusted channel. |
+| Possible phishing | Record the reported action, escalate suspected exposure promptly and use approved identity verification before changing access. |
+| Suspected insider misuse | Preserve the factual report and refer it to the authorised investigator. |
+| Possible ransomware | Escalate immediately and follow the organisation’s approved containment and continuity procedure. |
+
+**Discuss:** Rewrite “An attacker accessed my mailbox” using only the caller’s reported evidence.
+
+### “Please add the guest. Approval will follow.”
+
+In this fictional exercise, the caller says the guest is waiting. ICT has permission to edit the list. The designated list owner has yet to approve the change.
+
+Technical access and business approval answer different questions. Authentication establishes identity. Authorisation controls what someone may do. A person who can operate the system still needs a valid decision from the business owner for a sensitive change.
+
+> **Caller reply:** “I understand the guest is waiting. I’ll contact the designated list owner through our usual channel and update reception.”
 >
-> **Technician:** “Thank you for telling me. Please stop using that link. Did you also approve a sign-in request? You can tell me what happened without sharing your password or a code.”
+> **Ticket:** “Requested addition to list. Authorisation pending. List unchanged.”
 
-This could be **phishing**, where a deceptive message persuades someone to disclose information or take an unsafe action. Amaka has reported possible password exposure. Whether someone accessed her mailbox is a separate question for security to investigate.
+**Discuss:** Write your reply to the caller and the entry you would put in the ticket.
 
-**Security handover**
+### Prevent, detect and recover
 
-> Amaka reports entering her work password on a page linked from an unexpected email. She now cannot access work email. Advised her to stop using the link. Possible password exposure. Third-party access is unconfirmed.
+Prevent an unauthorised edit with restricted permissions. Detect unexpected changes through reviewed logs. Recover the approved list from a verified version.
 
-Submit the handover promptly through the approved channel. Record Amaka’s answer about sign-in requests, the incident reference when issued and a trusted way to reach her while email is unavailable. Verify her identity through the approved recovery procedure before changing account access. After security coordinates recovery, ask Amaka to open email through her usual route and confirm she can work again.
+Control categories describe implementation: managerial, operational, technical or physical. Functions describe purpose. A directive explains required steps; a deterrent discourages misuse; a corrective action fixes an identified problem. A compensating safeguard provides an approved alternative when the usual safeguard cannot operate. Recovery restores the service or verified data.
 
-### Recovery and closure are separate decisions
-
-Amaka may regain email access while security is still reviewing the incident. L1 can verify the support outcome by asking her to use the usual sign-in route and open her mailbox. The security owner decides whether further investigation or protective action is needed. Link the service ticket to the incident so that restoring access does not erase the outstanding work.
-
-**If Amaka needs email urgently**, acknowledge the deadline and offer to check for an approved business workaround. Avoid sending work mail to a personal account or granting access through somebody else’s login. Both would introduce another privacy problem.
-
-**Try the handover.** A colleague proposes writing, “The attacker read Amaka’s email and we secured her account.” Which parts could you verify from her call?
-
-<details>
-<summary>Compare your reasoning</summary>
-
-The call establishes that Amaka reported entering a password and losing access. It supplies no mailbox activity record and no confirmation of completed recovery. Record her words, the advice you actually gave and the action owner. Add findings or recovery actions only when the authorised team confirms them.
-
-</details>
+**Discuss:** Who approves the change, who checks it, and who confirms the correct list is back in use?
 
 ## AI in enterprise IT support
 
-**Artificial intelligence (AI)** uses learned patterns to perform tasks such as grouping related tickets or drafting a reply. The same care you took with Amaka’s handover applies here. A technician needs to know which claims the evidence supports before sending an AI-assisted message.
+### What AI can help the desk do
 
-### Three reports about payroll
+AI can group reports, summarise a ticket, retrieve guidance or draft a reply. A technician verifies the grouping, source and wording.
 
-- **Amaka, Lagos reception:** “Payroll shows ‘Service unavailable’.”
-- **Musa, Ibadan dispatch:** “I see the same error. Work email still opens.”
-- **Efe, working remotely:** “I can sign in to the staff portal, but the payroll page won’t load.”
+An assistant’s fluent explanation may include unsupported details. A technician checks the employee’s wording, the service owner’s status record and the applicable procedure. A published recovery notice still needs to be compared with the individual user’s original task.
 
-A shared service is worth checking. The reports establish difficulty opening payroll. The cause and any effect on salary payments are still unknown.
+**Discuss:** What happens if an assistant confidently invents a cause?
 
-### Giving the assistant a useful task
+### Choose what enters the prompt
 
-**Prompt engineering** means writing an instruction that specifies the task, its limits and the output you need. “Fix payroll” leaves the assistant guessing. A technician could give an approved assistant this instruction instead:
+Raw fictional ticket: “I’m Tola, ID TR-04. My attendance list is attached. Two jobs are waiting in the Reception queue.”
 
-> Summarise the impact described in the tickets. Identify one unknown and suggest one read-only check. Draft a short employee update. Include a cause or recovery estimate only if the application owner has confirmed it.
 
-**Context engineering** means choosing the evidence, rules and access available to the assistant. Here, the useful evidence is the three ticket summaries and any verified update from the payroll application owner. One rule is that a technician must approve the outgoing message.
 
-Suppose Musa’s original ticket includes his staff number and an attached payslip. Prepare it for the assistant as **“Ibadan branch reports ‘Service unavailable’ when opening payroll. Work email opens.”** The location, symptom and comparison service help the investigation. The staff number and payslip can stay out of the AI input.
+Prepared input: “Two jobs are waiting in Reception.”
 
-### Building a small, usable context
+Reusable prompt: ‘Using the supplied reports, draft two sentences for staff. Give the affected service, one unknown and a read-only check. Mention cause or recovery time only if the service owner confirms it.’ Include the location only when it helps distinguish affected services.
 
-For an assistant working on payroll, the context can fit in a short ticket note:
+**Discuss:** Why keep the queue and symptom? Why leave out the attachment?
 
-- **Reports:** Lagos and Ibadan report a payroll error. A remote employee can open the staff portal but cannot load payroll.
-- **Source:** These observations come from users. The payroll owner has yet to confirm the service state.
-- **Boundaries:** The assistant can summarise and draft. A human checks the result and sends any update. Staff identifiers, bank details, attachments and credentials are unnecessary.
-- **Missing evidence:** Cause, recovery time and effects on payment processing are unknown. The approved service-status record is the next place to check.
+### Would you send this message?
 
-When the owner posts a new update, replace the old status in the context and label its source. A previous incident with the same error may suggest a question to ask, but its diagnosis cannot be copied into today’s incident.
+Two staff report jobs waiting in Reception. A different office queue works.
 
-**What a useful first draft looks like**
 
-> **Impact:** Staff in two branches and a remote worker report difficulty opening payroll.
->
-> **Unknown:** We have no verified cause or restoration estimate.
->
-> **Next check:** Read the payroll owner’s current status record.
->
-> **Employee message:** “We’ve received reports of difficulty opening payroll. We’ll share an update through the service desk when we have more information.”
 
-### Checking the draft against the evidence
+AI draft: “All Government House printing is down. The central server failed. We expect service back shortly.”
 
-> **AI draft:** “Users in two branches and a remote worker report difficulty opening payroll. A database failure caused the interruption.”
+These are fictional reports, separate from the earlier misdirected job. The users’ reports establish a local symptom. Another working queue narrows the reported scope. A read-only check of the current status record is a sensible next step.
 
-**Which sentence could you send?** The tickets support the first. None identifies a database failure. The payroll owner later confirms a service interruption and says the investigation is underway. The technician can now send:
+**Discuss:** Individually mark each claim as supported, contradicted or unverified.
 
-> The payroll application owner has confirmed an access problem and is investigating. We’ll update this ticket when we receive a verified recovery notice.
+### The owner confirms a paused queue
 
-### Agentic AI and safe use
+Approved status record: “Reception queue paused. Other office queue available. Investigation continues.”
 
-**Agentic AI** can plan steps and use tools. For the payroll case, an agent could read the ticket summaries, propose grouping them, check the official status record and draft the update. Give it only the access those steps require. This is **least privilege**. The technician verifies the source, approves the grouping and decides what to send. Payroll edits and staff-wide messaging stay outside the agent’s permissions.
+The new source supports a stronger statement about the queue’s state. It gives no cause or restoration estimate. A useful update tells staff what they can do now and which team will communicate next.
 
-### What happens when the agent cannot verify a result?
+**Discuss:** Write an update in 35 words. Ask a partner to identify the source for each claim.
 
-Suppose the agent can read tickets but the status service is unavailable. It should record that the status check failed, return a draft limited to user reports and leave the operator to contact the owner. It should never turn an unavailable status record into a statement that payroll is healthy.
+### What could an agent do?
 
-A technician can review the agent’s work against a short record: which ticket summaries it read, which status source it checked, what that source returned and who approved the message. A ticket attachment is content supplied by a user. Instructions inside it do not grant the assistant permission to change accounts, disclose records or skip review.
+Read sanitised tickets → check approved status → draft update → technician reviews and sends.
 
-### Ethical decisions at the service desk
 
-Ethical use also affects whose problem gets attention. Apply the same evidence standard to Efe’s remote report as to the branch reports, and set priority according to the impact on people’s work. Use an approved tool, keep credentials and personal payroll details private, and take responsibility for the message you send.
 
-When the owner announces recovery, ask affected staff at both branches and remotely to open payroll through their usual route. They can confirm that their payslips open without sharing a copy. Record who can work again and follow up with anyone still affected.
+If lookup fails, record the failed check and return to the technician.
 
-### Putting the whole lesson into practice
+Least privilege means limiting the agent to the access needed. Keep an auditable record of sources and approvals. Treat attachments as evidence to review. Text in a ticket cannot grant the assistant additional authority.
 
-Suppose Lagos and Ibadan confirm that payroll opens again. Efe still cannot load it from home. The AI assistant proposes closing all three tickets because the owner marked the service restored. What would you send, what would you record and what would you check next?
+This describes **agentic AI engineering**. Define allowed tools, data sources, stopping conditions and the person responsible for review. The classroom exercise demonstrates manual input and review. A connected agent would require a separately authorised integration.
 
-<details>
-<summary>Compare your response with a worked ticket update</summary>
+**Discuss:** Which permissions are necessary for the read-and-draft task?
 
-**Reply to Efe:** “Thank you for checking. The branches can open payroll again, but your access is still affected. Does the staff portal open through your usual route? Please tell me the exact message you see when you select Payroll. You can leave out your payslip and account details.”
+### Who owns the message?
 
-**Internal note:** “Owner reports service restored. Lagos and Ibadan users confirmed access. Remote user still reports failure. Keep that ticket open. Check the current symptom and whether other remote users are affected. Cause of the remaining failure is unknown.”
+Use approved data and tools. Verify material claims. Apply the same evidence standard to each employee. Assign a human owner to the reply.
 
-**Decision:** Close the verified branch cases according to procedure. Review the remote case separately before deciding whether it shares the original cause. The technician has verified the user’s task, protected sensitive information and corrected an AI suggestion with evidence from the people doing the work.
+When the tool is unavailable, the desk can apply the same reasoning manually. Good judgement is visible in the data omitted, the uncertainty recorded and the follow-up promised.
 
-</details>
+**Discuss:** Name one piece of data you withheld and one claim you changed.
+
+### Which tickets can close?
+
+The original complaints were two sign-in failures and one failed record submission. All three officers can now sign in. The third officer still cannot submit.
+
+Model reply: ‘Thanks for checking. I’ll keep your ticket open. What message appears when you select Submit? Please share the error text and leave out the visitor’s details.’ The affected employee confirms the task, even when the owner reports service recovery.
+
+**Discuss:** Write your closure decision and the next sentence you would send.
+
+### Continue your training with FEMTECH
+
+Register for **IT Support Operations and Systems Administration** at the **FITI front desk** or message **07059961675** with the course name. Visit the [FEMTECH Training website](https://femtechtraining.com/) for information.
