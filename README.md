@@ -79,6 +79,18 @@ Capture:
 
 Do not write “the server is broken” when the only evidence is that one user cannot print. Write “one user reports two jobs waiting in the Reception queue; another queue printed a test page; server cause is not verified.”
 
+### When a ticket can close
+
+Restoring part of a service does not automatically close every related ticket. Close a ticket only when:
+
+- the original user task works again, or the requester accepts an agreed workaround;
+- the action taken and evidence are recorded;
+- any privacy or security concern has an owner;
+- the user or service owner has been updated;
+- no required approval or follow-up is still pending.
+
+For example, if three officers report sign-in problems and all three can now sign in, those tickets can be closed after confirmation. If one officer can sign in but still cannot submit a record, keep that ticket open and capture the exact error, time and application owner. A service owner saying “the platform is back” does not prove that every user’s original task works.
+
 ## Where support responsibility changes
 
 Titles vary between organisations. The following levels describe responsibility, not a guarantee that every employer uses exactly the same structure.
@@ -530,6 +542,19 @@ Useful message:
 > “Thanks for checking. I will keep this ticket open because sign-in is working but Submit still fails. Please share the exact error text and time of the attempt. Do not send the visitor’s details. I will check the application owner’s status and update you by the agreed time.”
 
 Service recovery is not the same as ticket closure. The person affected and the original business task still matter.
+
+### Evidence an attendee should be able to produce
+
+At the end of the session, an attendee should be able to produce a small, sanitised evidence set:
+
+- one incident ticket that separates reported, observed, verified and unknown information;
+- one escalation note that identifies business impact, risk and the next owner;
+- one cybersecurity handover that avoids unsupported claims;
+- one improved AI prompt with relevant, minimised context;
+- one short review showing which AI claims are supported, contradicted or unverified;
+- one personal learning plan naming the next skill and the evidence they will practise.
+
+These outputs are not a separate workbook. They are the practical proof that the attendee can apply the ideas in this note.
 
 ## The support mindset
 
